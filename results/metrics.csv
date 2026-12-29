@@ -1,0 +1,27 @@
+noise,filter,window,mse,psnr
+Gaussian,Noisy (no filter),-,374.7137,22.3938
+Gaussian,Arithmetic Mean,3,118.6746,27.3872
+Gaussian,Geometric Mean,3,230.8384,24.4977
+Gaussian,Median,3,130.6565,26.9695
+Gaussian,Adaptive Local,3,106.4467,27.8595
+Gaussian,Arithmetic Mean,5,157.0145,26.1714
+Gaussian,Geometric Mean,5,403.0111,22.0776
+Gaussian,Median,5,135.3784,26.8153
+Gaussian,Adaptive Local,5,88.7904,28.6471
+Gaussian,Arithmetic Mean,7,213.0068,24.8469
+Gaussian,Geometric Mean,7,615.3817,20.2394
+Gaussian,Median,7,171.5165,25.7877
+Gaussian,Adaptive Local,7,88.4564,28.6635
+Salt-and-pepper,Noisy (no filter),-,1067.4919,17.8472
+Salt-and-pepper,Arithmetic Mean,3,207.4340,24.9620
+Salt-and-pepper,Geometric Mean,3,4484.7736,11.6134
+Salt-and-pepper,Median,3,63.4592,30.1059
+Salt-and-pepper,Adaptive Local,3,670.0834,19.8695
+Salt-and-pepper,Arithmetic Mean,5,197.2191,25.1813
+Salt-and-pepper,Geometric Mean,5,10235.1032,8.0299
+Salt-and-pepper,Median,5,106.4811,27.8581
+Salt-and-pepper,Adaptive Local,5,414.4403,21.9562
+Salt-and-pepper,Arithmetic Mean,7,240.4140,24.3212
+Salt-and-pepper,Geometric Mean,7,15549.4444,6.2137
+Salt-and-pepper,Median,7,154.2583,26.2483
+Salt-and-pepper,Adaptive Local,7,314.5917,23.1533
